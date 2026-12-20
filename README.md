@@ -10,6 +10,8 @@ every clause — **Compliant / Non-compliant / Vague / Missing** — against the
 Labor Code, PD 851, and the mandatory-benefits statutes, each verdict backed
 by a citation and a plain-English explanation.
 
+**Case study: <docs/case-study.html>**
+
 **Try it: <https://aegix-ai-zeref.vercel.app>** — sign in with Google or an
 email. Verdicts stream in live as each clause is judged; a full analysis
 takes about a minute.
