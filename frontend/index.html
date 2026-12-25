@@ -13,11 +13,39 @@
         document.documentElement.classList.add('dark')
       }
     </script>
-    <title>Aegix AI — PH Contract Compliance</title>
+    <title>Aegix AI: Philippine Employment Contract Checker</title>
     <meta
       name="description"
-      content="Aegix AI — Philippine employment contract compliance checker. Not legal advice."
+      content="Upload a Philippine employment contract and see which clauses break labor law, each verdict with its legal citation. Screening, not legal advice."
     />
+    <link rel="canonical" href="https://aegix-ai-zeref.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aegix-ai-zeref.vercel.app/" />
+    <meta property="og:title" content="Aegix AI: Philippine Employment Contract Checker" />
+    <meta property="og:description" content="Upload a Philippine employment contract and see which clauses break labor law, each verdict with its legal citation. Screening, not legal advice." />
+    <meta property="og:image" content="https://zeref538.github.io/aegix-ai/img/app-home.png" />
+    <meta property="og:image:width" content="1628" />
+    <meta property="og:image:height" content="972" />
+    <meta property="og:image:alt" content="Aegix home screen with an upload box for an employment contract" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Aegix AI",
+      "url": "https://aegix-ai-zeref.vercel.app/",
+      "description": "Upload a Philippine employment contract and see which clauses break labor law, each verdict with its legal citation. Screening, not legal advice.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (web browser)",
+      "isAccessibleForFree": true,
+      "image": "https://zeref538.github.io/aegix-ai/img/app-home.png",
+      "author": {
+        "@type": "Person",
+        "name": "John Andrei Martinez",
+        "url": "https://johnandrei.vercel.app/"
+      }
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,7 +55,15 @@
   </head>
 
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <noscript>
+        <h1>Aegix AI: spot illegal clauses before you sign</h1>
+        <p>Add a Philippine employment contract as a PDF or Word file, or paste the text. Aegix grades each clause as compliant, non-compliant, vague or missing, and cites the Labor Code or the statute behind every verdict.</p>
+        <p>It checks seven kinds of clause: probation, termination, pay and 13th-month, SSS, PhilHealth and Pag-IBIG, hours and overtime, IP ownership, and dispute resolution.</p>
+        <p>Automated screening, not legal advice. Ask a qualified Philippine labor lawyer for binding guidance.</p>
+        <p>The checker needs JavaScript. <a href="https://zeref538.github.io/aegix-ai/case-study.html">Read the case study</a> or <a href="https://github.com/Zeref538/aegix-ai">see the source code</a>.</p>
+      </noscript>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
