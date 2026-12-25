@@ -5,7 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aegix AI: Checking Philippine Employment Contracts Against the Labor Code</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
-<meta name="description" content="Case study: a RAG system that grades every clause of a Philippine employment contract Compliant, Non-compliant, Vague or Missing, with a statute citation. 84.5% verdict accuracy on 18 labeled contracts, and the 18 verdicts it still gets wrong.">
+<meta name="description" content="Case study: an AI that checks each clause of a Philippine employment contract against the law and cites it. 84.5% verdict accuracy on 18 labeled contracts.">
+<link rel="canonical" href="https://zeref538.github.io/aegix-ai/case-study.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zeref538.github.io/aegix-ai/case-study.html">
+<meta property="og:title" content="Aegix AI: Checking Philippine Employment Contracts Against the Labor Code">
+<meta property="og:description" content="Case study: an AI that checks each clause of a Philippine employment contract against the law and cites it. 84.5% verdict accuracy on 18 labeled contracts.">
+<meta property="og:image" content="https://zeref538.github.io/aegix-ai/img/app-home.png">
+<meta property="og:image:width" content="1628">
+<meta property="og:image:height" content="972">
+<meta property="og:image:alt" content="Aegix home screen with an upload box for an employment contract">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Aegix AI: Checking Philippine Employment Contracts Against the Labor Code","description":"Case study: an AI that checks each clause of a Philippine employment contract against the law and cites it. 84.5% verdict accuracy on 18 labeled contracts.","url":"https://zeref538.github.io/aegix-ai/case-study.html","image":"https://zeref538.github.io/aegix-ai/img/app-home.png","inLanguage":"en","author":{"@type":"Person","name":"John Andrei Martinez","url":"https://johnandrei.vercel.app/"}}</script>
 <style>
 
   /* Self-hosted (SIL OFL, fonts/OFL.txt): no request to Google Fonts. */
@@ -738,7 +749,7 @@
   </p>
 
   <figure class="doc-fig">
-    <a href="img/results.png" class="fig-open"><img src="img/results.png" alt="Bar chart of four metrics, baseline versus current: precision 100.0 to 99.0, recall 92.3 to 100.0, verdict accuracy 67.2 to 84.5, citation accuracy 90.5 to 94.8 percent" loading="lazy"></a>
+    <a href="img/results.png" class="fig-open"><img src="img/results.png" width="1223" height="677" alt="Bar chart of four metrics, baseline versus current: precision 100.0 to 99.0, recall 92.3 to 100.0, verdict accuracy 67.2 to 84.5, citation accuracy 90.5 to 94.8 percent" loading="lazy"></a>
     <figcaption>Drawn from <code>eval/results_baseline.json</code> and <code>eval/results.json</code> by <code>docs/make_figures.py</code>.</figcaption>
   </figure>
 
@@ -926,7 +937,7 @@ event: done       {"report": {...}}               (same schema as /analyze)</cod
     <div class="console-main">
 
   <figure class="doc-fig">
-    <a href="img/category.png" class="fig-open"><img src="img/category.png" alt="Bar chart of verdicts right per clause category, baseline versus current. Termination 9 to 18 of 18, pay 12 to 18 of 18, benefits 9 to 13, hours 6 to 8, probation 16 and IP 8 of 8 unchanged, dispute 18 to 17" loading="lazy"></a>
+    <a href="img/category.png" class="fig-open"><img src="img/category.png" width="1223" height="731" alt="Bar chart of verdicts right per clause category, baseline versus current. Termination 9 to 18 of 18, pay 12 to 18 of 18, benefits 9 to 13, hours 6 to 8, probation 16 and IP 8 of 8 unchanged, dispute 18 to 17" loading="lazy"></a>
     <figcaption>Drawn from the two result files by <code>docs/make_figures.py</code>. Termination and pay account for 15 of the 20 extra right answers.</figcaption>
   </figure>
 
@@ -990,7 +1001,7 @@ event: done       {"report": {...}}               (same schema as /analyze)</cod
   </p>
 
   <figure class="doc-fig">
-    <a href="img/errors.png" class="fig-open"><img src="img/errors.png" alt="Table of the 18 wrong verdicts: Compliant judged Vague 6, Compliant judged Non-compliant 5, Vague judged Non-compliant 3, Vague judged Compliant 3, Missing judged Compliant 1" loading="lazy"></a>
+    <a href="img/errors.png" class="fig-open"><img src="img/errors.png" width="1160" height="470" alt="Table of the 18 wrong verdicts: Compliant judged Vague 6, Compliant judged Non-compliant 5, Vague judged Non-compliant 3, Vague judged Compliant 3, Missing judged Compliant 1" loading="lazy"></a>
     <figcaption>Counted from <code>eval/results.json</code> by <code>docs/make_figures.py</code>. "Stricter" means the model graded harsher than the answer key.</figcaption>
   </figure>
 
@@ -1019,11 +1030,11 @@ event: done       {"report": {...}}               (same schema as /analyze)</cod
 
   <div class="two">
     <figure class="doc-fig" style="margin:0">
-      <a href="img/app-home.png" class="fig-open"><img src="img/app-home.png" alt="Aegix home screen: Spot illegal clauses before you sign, an upload box, and the seven categories that get checked" loading="lazy"></a>
+      <a href="img/app-home.png" class="fig-open"><img src="img/app-home.png" width="1628" height="972" alt="Aegix home screen: Spot illegal clauses before you sign, an upload box, and the seven categories that get checked" loading="lazy"></a>
       <figcaption>The home screen: upload or paste, and the seven checks.</figcaption>
     </figure>
     <figure class="doc-fig" style="margin:0">
-      <a href="img/app-report.png" class="fig-open"><img src="img/app-report.png" alt="A compliance report with counts per verdict and a card per clause showing verdict, reason and legal basis" loading="lazy"></a>
+      <a href="img/app-report.png" class="fig-open"><img src="img/app-report.png" width="1628" height="974" alt="A compliance report with counts per verdict and a card per clause showing verdict, reason and legal basis" loading="lazy"></a>
       <figcaption>A report: counts on top, one card per clause with its legal basis.</figcaption>
     </figure>
   </div>
